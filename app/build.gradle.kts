@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.ksp)
     alias(libs.plugins.serialization)
+    alias(libs.plugins.hilt.plugin)
 }
 
 android {
@@ -47,6 +48,7 @@ dependencies {
     implementation(libs.osmbonuspack)
 
     implementation(libs.androidx.room.ktx)
+    implementation(libs.androidx.material3)
     ksp(libs.androidx.room.compiler)
 
     implementation(libs.hilt.android)
@@ -57,6 +59,7 @@ dependencies {
 
     implementation(libs.androidx.hilt.navigation.compose)
     implementation(libs.serialization)
+
 
 
     implementation(libs.androidx.core.ktx)
